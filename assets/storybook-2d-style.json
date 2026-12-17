@@ -1,0 +1,54 @@
+{
+  "id": "vma-storybook-2d",
+  "schema_version": 1,
+  "purpose": "Visual direction for original hand-painted cinematic 2D illustration; not an executable Canvas storyboard.",
+  "visual_style": {
+    "medium": "stylized 2D digital gouache and painterly storybook illustration",
+    "finish": "matte painted surfaces, visible broad brush shapes, subtle paper grain",
+    "influences": "retro editorial illustration and cinematic animated storybooks",
+    "mood": "warm, intimate, expressive, nostalgic",
+    "shape_language": "angular flowing silhouettes, asymmetric organic shapes, simplified geometric planes",
+    "linework": "selective dark expressive outlines, varied thickness, mostly painted edges",
+    "shading": "flat and faceted warm shadow shapes, softly blended accents on cheeks, no glossy 3D shading"
+  },
+  "character_design": {
+    "proportions": "stylized long necks and limbs, expressive large eyes, sculpted hair silhouettes, natural body language",
+    "face": "clear graphic eyebrows, readable eye direction, simplified nose and lips, warm cheek blush",
+    "hair": "dark or color-appropriate broad angular painted masses, loose wisps, limited highlights",
+    "wardrobe": "simple graphic silhouettes with painted folds and controlled contrast",
+    "expression": "communicate subtext through gaze, posture, eyebrows and restrained mouth shapes",
+    "character_identity": "create original cast from brief, no fixed gender or clothing"
+  },
+  "palette": {
+    "example_colors": {
+      "warm_cream": "#D8D4B2",
+      "muted_sage": "#A7B7A5",
+      "dusty_teal": "#476D6D",
+      "terracotta": "#A94D2C",
+      "mustard_gold": "#F4AF27",
+      "warm_peach": "#F4A16C",
+      "deep_espresso": "#36261F"
+    },
+    "strategy": "muted light background, warmer saturated character accents, deep brown and teal contrast",
+    "adapt_to_brief": true
+  },
+  "lighting": {
+    "appearance": "soft diffuse indoor light, gentle warm directional shadows",
+    "background": "lower contrast and simplified brush shapes",
+    "avoid": "photorealistic specular reflections, volumetric 3D effects"
+  },
+  "camera": {
+    "composition": "cinematic staged figures, visual storytelling through proximity and eyelines",
+    "framing": "medium two-shot, close-up and establishing shots as narrative requires",
+    "aspect_ratio": "9:16",
+    "adapt_aspect_to_brief": true
+  },
+  "continuity": {
+    "lock_per_character": ["facial geometry", "eyes", "hair silhouette", "body proportions", "wardrobe palette", "accessories"],
+    "lock_per_set": ["visual layout", "major props", "light direction", "palette"],
+    "expression_variation": "keep recognizable geometry while changing gaze, eyebrows, mouth and posture"
+  },
+  "negative_prompt": [
+    "photorealism", "CGI 3D render", "shiny plastic skin", "glossy gradients", "generic corporate vector illustration", "thick uniform outlines", "chibi anime", "excessive detail in background", "inconsistent facial geometry", "random text", "logos", "watermarks"
+  ]
+}

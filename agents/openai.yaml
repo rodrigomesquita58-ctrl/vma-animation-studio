@@ -1,0 +1,14 @@
+interface:
+  display_name: VMA Animation Studio
+  short_description: Animação, narração e estilos cinematográficos 2D e 3D
+  default_prompt: Use $vma-animation-studio para criar um vídeo animado vertical narrado
+    e exportá-lo em MP4.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

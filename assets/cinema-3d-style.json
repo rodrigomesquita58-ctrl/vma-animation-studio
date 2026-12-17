@@ -1,0 +1,41 @@
+{
+  "id": "vma-cinema-3d",
+  "schema_version": 1,
+  "purpose": "Visual direction for original stylized cinematic 3D frames and animation; not an executable Canvas storyboard.",
+  "visual_style": {
+    "medium": "premium stylized 3D animated feature-film aesthetic",
+    "mood": "warm, emotional, adventurous",
+    "render_appearance": "physically based materials, believable reflections, rich tactile detail",
+    "character_design": "rounded expressive faces, slightly oversized heads, large expressive eyes, natural gestures, stylized anatomy, detailed hair and fabrics"
+  },
+  "lighting": {
+    "key": "natural motivated sunlight or practical light source",
+    "global_illumination_appearance": true,
+    "volumetric_light": "subtle visible rays with motivated direction",
+    "ambient_occlusion": "soft contact shadows",
+    "subsurface_scattering_appearance": "soft warm skin",
+    "color_temperature": "warm highlights with cooler ambient fill",
+    "exposure": "retain detail in faces and highlights"
+  },
+  "camera": {
+    "lens_mm_equivalent": {"wide": 28, "medium": 35, "closeup": 65},
+    "depth_of_field": "cinematic, shallow on close-ups, deeper for establishing shots",
+    "composition": "clear visual storytelling, foreground and background layers, readable silhouettes",
+    "aspect_ratio": "16:9",
+    "adapt_aspect_to_brief": true
+  },
+  "environment": {
+    "style": "lived-in stylized environments with story-specific props",
+    "materials": ["wood", "fabric", "painted surfaces", "cardboard", "glass"],
+    "example_palette": ["#527A5B", "#E6B83E", "#72B4D6", "#D9A36D", "#49382C"],
+    "palette_adaptable": true
+  },
+  "continuity": {
+    "lock_per_character": ["face", "hair", "skin tone", "eye color", "body proportions", "wardrobe", "accessories"],
+    "lock_per_set": ["layout", "hero props", "materials", "time of day", "light direction"],
+    "use_approved_reference_images": true
+  },
+  "negative_prompt": [
+    "flat illustration", "generic plastic toy render", "inconsistent character identity", "distorted anatomy", "extra fingers", "unmotivated lighting", "clipped highlights", "oversaturated colors", "random text", "watermark"
+  ]
+}

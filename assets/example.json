@@ -1,0 +1,23 @@
+{
+  "title": "Uma ideia em movimento",
+  "aspect": "9:16",
+  "accent": "#F6CE83",
+  "characters": {
+    "ana": {"shirt":"#639AA1","skin":"#D49A75","hair":"#51342D"},
+    "leo": {"shirt":"#C49358","skin":"#AD7958","hair":"#382F30"}
+  },
+  "scenes": [
+    {"title":"Tudo começa com uma ideia","label":"INÍCIO","set":"city","colors":["#254A60","#D6AD72"],"duration":3,"camera":{"focus":640,"crop":1100},
+      "cast":[{"id":"ana","from":[180,575],"to":[500,575],"action":"walk"},{"id":"leo","position":[830,575],"action":"gesture","flip":-1}],
+      "props":[{"type":"phone","x":670,"y":365,"scale":0.8,"motion":"float","pop":true}],
+      "beats":[{"start":0,"end":3,"caption":"Tudo começa com uma ideia."}]},
+    {"title":"Um plano vira ação","label":"DESENVOLVIMENTO","set":"office","colors":["#32485D","#C18775"],"duration":4,"camera":{"focus":650,"crop":1150},
+      "cast":[{"id":"ana","position":[400,575],"action":"gesture"},{"id":"leo","position":[900,575],"mood":"worry","action":"react"}],
+      "props":[{"type":"paper","from":[650,-100],"to":[650,365],"motion":"float","label":"PLANO","scale":1.1}],
+      "beats":[{"start":0,"end":2,"caption":"Organize o próximo passo."},{"start":2,"end":4,"caption":"Transforme o plano em ação."}]},
+    {"title":"O resultado aparece","label":"CONCLUSÃO","set":"stage","colors":["#275C56","#E8C37E"],"duration":3,"camera":{"focus":640,"crop":1120},
+      "cast":[{"id":"ana","position":[400,575],"action":"gesture"},{"id":"leo","position":[900,575],"action":"gesture","flip":-1}],
+      "props":[{"type":"check","x":640,"y":320,"scale":1.1,"motion":"bounce","pop":true}],
+      "beats":[{"start":0,"end":3,"caption":"Agora é hora de celebrar."}]}
+  ]
+}
